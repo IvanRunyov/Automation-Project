@@ -64,9 +64,10 @@ public class PlaywrightPageProvider {
 
     private void initBrowser() {
         Playwright playwright = Playwright.create();
-        playwright.selectors().setTestIdAttribute("data-test");
+        playwright.selectors().setTestIdAttribute("data-qid");
 
         Browser browser = launchBrowser(playwright);
+
         page = browser.newPage();
     }
 

@@ -4,7 +4,10 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class LoginPage {
-    public final String UsernameField = "//input[@id='user-name']";
+
+    public final String signInButton = "nav-login-btn";
+
+    public final String UsernameField = "username";
     public final String PasswordField = "password";
-    public final String LoginButton = "login-button";
+    public final String LoginButton = "login-btn";
 }

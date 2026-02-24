@@ -1,6 +1,7 @@
 package stepDefinition;
 
 import Drivers.PlaywrightPageProvider;
+import io.cucumber.java.PendingException;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Then;
@@ -34,6 +35,14 @@ public class LoginSteps {
         System.out.println("Step 0: Website is opened");
     }
 
+    @Given("the user is logged in")
+    public void theUserIsLoggedIn() {
+        pageProvider.getPage().getByTestId(loginPage.signInButton).click();
+        pageProvider.getPage().getByTestId(loginPage.UsernameField).fill(username);
+        pageProvider.getPage().getByTestId(loginPage.PasswordField).fill(password);
+        pageProvider.getPage().getByTestId(loginPage.LoginButton).click();
+    }
+
     @When("the user enter valid username")
     public void theUserEnterValidUsername() {
         pageProvider.getPage().locator(loginPage.UsernameField).fill(username);
@@ -52,12 +61,14 @@ public class LoginSteps {
         System.out.println("Step 4: Click the login button");
     }
 
-    @Then("the user should see Home page displayed")
-    public void theUserShouldSeeHomePageDisplayed() {
-    }
-
     @Then("the user should see page header value is {string}")
     public void theUserShouldSeeHeaderValueIs(String headerValue) {
         assertThat(pageProvider.getPage().getByTestId(homePage.Header)).containsText(headerValue);
+    }
+
+    @When("the popup is intercepted")
+    public void thePopupIsIntercepted() {
+        pageProvider.getPage().route("**/popup", route -> route.abort());
+        System.out.println("Step 5: Popup is intercepted");
     }
 }
