@@ -1,4 +1,4 @@
-package stepDefinition;
+package stepdefinition;
 
 import Drivers.PlaywrightPageProvider;
 import io.cucumber.java.en.Given;
@@ -36,19 +36,19 @@ public class LoginSteps {
 
     @When("the user enter valid username")
     public void theUserEnterValidUsername() {
-        pageProvider.getPage().locator(loginPage.UsernameField).fill(username);
+        pageProvider.getPage().locator(loginPage.usernameField).fill(username);
         System.out.println("Step 2: The user enter username");
     }
 
     @And("the user enter valid password")
     public void theUserEnterValidPassword() {
-        pageProvider.getPage().getByTestId(loginPage.PasswordField).fill(password);
+        pageProvider.getPage().getByTestId(loginPage.passwordField).fill(password);
         System.out.println("Step 3: The user enter password");
     }
 
     @And("the user click on the login button")
     public void theUserClickOnTheLoginButton() {
-        pageProvider.getPage().getByTestId(loginPage.LoginButton).click();
+        pageProvider.getPage().getByTestId(loginPage.loginButton).click();
         System.out.println("Step 4: Click the login button");
     }
 
@@ -58,6 +58,6 @@ public class LoginSteps {
 
     @Then("the user should see page header value is {string}")
     public void theUserShouldSeeHeaderValueIs(String headerValue) {
-        assertThat(pageProvider.getPage().getByTestId(homePage.Header)).containsText(headerValue);
+        assertThat(pageProvider.getPage().getByTestId(homePage.header)).containsText(headerValue);
     }
 }

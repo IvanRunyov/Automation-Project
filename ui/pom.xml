@@ -16,6 +16,7 @@
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+
     <dependencies>
         <dependency>
             <groupId>io.cucumber</groupId>
@@ -53,7 +54,6 @@
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
         </dependency>
-
     </dependencies>
 
     <build>
@@ -61,12 +61,12 @@
             <testResource>
                 <directory>src/test/resources</directory>
             </testResource>
-            <testResource>
-                <directory>src/test/java</directory>
-                <includes>
-                    <include>**/*.feature</include>
-                </includes>
-            </testResource>
+        <testResource>
+        <directory>src/test/java</directory>
+        <includes>
+            <include>**/*.feature</include>
+        </includes>
+        </testResource>
         </testResources>
     </build>
 
