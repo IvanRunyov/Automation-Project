@@ -1,0 +1,19 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Cucumber API" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java">
+    <option name="CUCUMBER_CORE_VERSION" value="7" />
+    <option name="FILE_PATH" value="$PROJECT_DIR$/api/src/test/resources/features/user.feature" />
+    <option name="GLUE" value="org.example" />
+    <option name="MAIN_CLASS_NAME" value="io.cucumber.core.cli.Main" />
+    <module name="api" />
+    <option name="PROGRAM_PARAMETERS" value="--glue org.example" />
+    <option name="WORKING_DIRECTORY" value="$MODULE_WORKING_DIR$" />
+    <extension name="software.aws.toolkits.jetbrains.core.execution.JavaAwsRunConfigurationExtension">
+      <option name="awsCredential" />
+      <option name="region" />
+      <option name="useCurrentProfile" value="true" />
+    </extension>
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -14,12 +14,10 @@ public class UiHooks {
 
     public Page page;
     private final PlaywrightPageProvider pageProvider;
-    private final UiUtils uiUtils;
 
      @Before(value = "@ui", order = 1)
      public void preparePlaywrightInstance() {
          page = pageProvider.getPage();
-         uiUtils.addConsentCookies(pageProvider.browserContext, baseUrl);
      }
 
     // @After(value = "@ui", order = 1)
