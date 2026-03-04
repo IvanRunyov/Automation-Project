@@ -27,6 +27,7 @@
         <junit-version>4.13.2</junit-version>
         <playwright-version>1.58.0</playwright-version>
         <rest-assured-version>6.0.0</rest-assured-version>
+        <java-faker-version>0.15</java-faker-version>
     </properties>
 
     <dependencyManagement>
@@ -109,6 +110,12 @@
                 <artifactId>lombok</artifactId>
                 <version>1.18.42</version>
                 <scope>provided</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>com.github.javafaker</groupId>
+                <artifactId>javafaker</artifactId>
+                <version>${java-faker-version}</version>
             </dependency>
         </dependencies>
     </dependencyManagement>

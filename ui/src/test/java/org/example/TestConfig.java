@@ -6,6 +6,6 @@ import org.springframework.context.annotation.Configuration;
 
 @Configuration
 @EnableAutoConfiguration
-@ComponentScan(basePackages = {"org.example", "stepDefinition", "hooks", "Drivers"})
+@ComponentScan(basePackages = {"org.example", "stepDefinition", "hooks", "Drivers", "context"})
 public class TestConfig {
 }
